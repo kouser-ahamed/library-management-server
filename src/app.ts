@@ -1,11 +1,13 @@
-import express from 'express';
+import express from "express";
+import cors from "cors";
 
 const app = express();
+app.use(cors({ origin: "http://localhost:3000" }));
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
 
-
-
-const port = process.env.PORT || 5000;
-
-app.listen(port, () => {
-  console.log("Server is running....!");
+app.get("/", (req, res) => {
+  res.send("Hello Developer!");
 });
+
+export default app;
