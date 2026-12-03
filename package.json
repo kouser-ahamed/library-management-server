@@ -2,8 +2,10 @@
   "name": "library-management-server",
   "version": "1.0.0",
   "description": "Server Build With Express.js Setup Basic Server Library Mnanagement   - book   - auth   - borrow",
-  "main": "index.js",
+  "main": "server.ts",
   "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx dist/app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -13,7 +15,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/kouser-ahamed/library-management-server/issues"
   },
@@ -26,6 +28,9 @@
     "typescript": "^7.0.2"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11"
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15"
   }
 }
