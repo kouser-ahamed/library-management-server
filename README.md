@@ -3,4 +3,6 @@ Setup Basic Server
 Library Mnanagement
   - book
   - auth
+   -- id, name , password, email, role, 
   - borrow
+  - 

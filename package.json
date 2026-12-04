@@ -2,10 +2,11 @@
   "name": "library-management-server",
   "version": "1.0.0",
   "description": "Server Build With Express.js Setup Basic Server Library Mnanagement   - book   - auth   - borrow",
-  "main": "server.ts",
+  "main": "dist/server.js",
   "scripts": {
     "dev": "tsx watch src/server.ts",
-    "start": "tsx dist/app.js",
+    "build": "tsc",
+    "start": "node dist/server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -31,6 +32,7 @@
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
     "tsx": "^4.23.15"
   }
 }
