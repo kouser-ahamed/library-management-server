@@ -24,3 +24,5 @@ const register: RequestHandler = async (req, res, next) => {
     });
   }
 };
+
+export default { register };
